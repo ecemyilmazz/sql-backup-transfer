@@ -1,0 +1,37 @@
+# Hassas Dosyalar - ASLA YUKLENMEZ
+mail-cred.xml
+*.cred
+*.credential
+credentials.json
+secrets.json
+
+# Log Dosyalari
+*.log
+Logs/
+logs/
+
+# Yedek Dosyalari
+*.bak
+*.rar
+*.zip
+*.7z
+TempRar/
+
+# IDE / Editor Dosyalari
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows Sistem Dosyalari
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# PowerShell Modul Dosyalari
+*.psd1.tmp
+
+# Yedek script dosyalari
+*.eski
+*.backup
+*.old
